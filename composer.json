@@ -27,19 +27,19 @@
         "symfony/string": "8.1.*",
         "symfony/twig-bundle": "8.1.*",
         "symfony/yaml": "8.1.*",
-        "twig/extra-bundle": "^v3.29.0",
-        "twig/twig": "^v3.30.0"
+        "twig/extra-bundle": "^3.32.0",
+        "twig/twig": "^3.32.1"
     },
     "require-dev": {
-        "friendsofphp/php-cs-fixer": "^3.95.30",
-        "phpstan/extension-installer": "^1.4",
-        "phpstan/phpstan": "^2.3.6",
-        "phpstan/phpstan-phpunit": "^2.1.2",
-        "phpstan/phpstan-symfony": "^2.1.1",
-        "phpunit/phpunit": "^13.4.7",
+        "friendsofphp/php-cs-fixer": "^3.95.33",
+        "phpstan/extension-installer": "^1.4.4",
+        "phpstan/phpstan": "^2.4.1",
+        "phpstan/phpstan-phpunit": "^2.1.11",
+        "phpstan/phpstan-symfony": "^2.1.3",
+        "phpunit/phpunit": "^13.5.7",
         "symfony/debug-bundle": "8.1.*",
         "symfony/maker-bundle": "^1.68.0",
-        "vincentlanglet/twig-cs-fixer": "^4.1.2"
+        "vincentlanglet/twig-cs-fixer": "^4.2.1"
     },
     "config": {
         "allow-plugins": {
